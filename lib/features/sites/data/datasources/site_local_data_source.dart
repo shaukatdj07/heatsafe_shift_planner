@@ -64,7 +64,7 @@ class SiteLocalDataSourceImpl implements SiteLocalDataSource {
       _table,
       columns: ['id'],
       where: 'user_id = ? AND is_deleted = 0 AND LOWER(name) = LOWER(?)$exclusion',
-      whereArgs: [userId, name, if (excludeId != null) excludeId],
+      whereArgs: [userId, name, ? excludeId],
       limit: 1,
     );
     return rows.isNotEmpty;
