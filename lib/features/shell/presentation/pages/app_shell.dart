@@ -33,7 +33,7 @@ class AppShell extends StatelessWidget {
               ),
               layoutBuilder: (current, previous) => Stack(
                 alignment: Alignment.centerLeft,
-                children: [...previous, if (current != null) current],
+                children: [...previous, ? current],
               ),
               child: Text(tab.label, key: ValueKey(tab)),
             ),
