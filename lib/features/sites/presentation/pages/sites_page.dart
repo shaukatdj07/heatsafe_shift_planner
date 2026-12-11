@@ -94,7 +94,7 @@ class SitesPage extends StatelessWidget {
                   104,
                 ),
                 itemCount: state.sites.length,
-                separatorBuilder: (_, __) => const SizedBox(height: AppSpacing.sm + 4),
+                separatorBuilder: (_, _) => const SizedBox(height: AppSpacing.sm + 4),
                 itemBuilder: (context, index) {
                   final site = state.sites[index];
                   return Reveal(
