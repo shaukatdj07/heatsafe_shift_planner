@@ -176,7 +176,7 @@ class ShiftPlanLocalDataSourceImpl implements ShiftPlanLocalDataSource {
         siteId,
         ShiftTime.dateKey(date),
         name,
-        if (excludeId != null) excludeId,
+        ? excludeId,
       ],
       limit: 1,
     );
@@ -205,7 +205,7 @@ class ShiftPlanLocalDataSourceImpl implements ShiftPlanLocalDataSource {
         ShiftTime.dateKey(date),
         ShiftTime.format(startMinutes),
         ShiftTime.format(endMinutes),
-        if (excludeId != null) excludeId,
+        ? excludeId,
       ],
       limit: 1,
     );
