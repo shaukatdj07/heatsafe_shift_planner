@@ -275,4 +275,6 @@ Weather data by [Open-Meteo.com](https://open-meteo.com). The free API is for no
 
 ## Author
 
-Shaukat Ullah
+## Author
+
+**Shaukat Ullah** - [@shaukatdj07](https://github.com/shaukatdj07)
