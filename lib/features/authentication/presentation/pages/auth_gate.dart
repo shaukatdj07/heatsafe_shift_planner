@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
@@ -14,11 +16,38 @@ import 'login_page.dart';
 import 'onboarding_page.dart';
 import 'splash_page.dart';
 
-class AuthGate extends StatelessWidget {
+class AuthGate extends StatefulWidget {
   const AuthGate({super.key});
 
   @override
+  State<AuthGate> createState() => _AuthGateState();
+}
+
+class _AuthGateState extends State<AuthGate> {
+  static const Duration _minSplash = Duration(seconds: 2);
+
+  bool _splashDone = false;
+  Timer? _timer;
+
+  @override
+  void initState() {
+    super.initState();
+    _timer = Timer(_minSplash, () {
+      if (mounted) setState(() => _splashDone = true);
+    });
+  }
+
+  @override
+  void dispose() {
+    _timer?.cancel();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
+
+    if (!_splashDone) return const SplashPage();
+
     final status = context.select((AuthCubit cubit) => cubit.state.status);
     final userId = context.select((AuthCubit cubit) => cubit.state.user?.uid);
     final onboardingCompleted =
