@@ -10,7 +10,7 @@ A Flutter mobile app that turns an hourly weather forecast into a practical outd
 
 | Splash | Onboarding | Log in |
 | --- | --- | --- |
-| <img src="docs/screenshots/01_splash.png" width="220" alt="Splash screen"> | <img src="docs/screenshots/02_onboarding.png" width="220" alt="Onboarding cards"> | <img src="docs/screenshots/03_login.png" width="220" alt="Log in screen"> |
+| <img src="docs/screenshots/01_splash.png" width="220" alt="Splash screen"> | <img src="docs/screenshots/02_onboarding.jpg" width="220" alt="Onboarding cards"> | <img src="docs/screenshots/03_login.png" width="220" alt="Log in screen"> |
 
 | Sign up | Forgot password |
 | --- | --- |
@@ -20,27 +20,27 @@ A Flutter mobile app that turns an hourly weather forecast into a practical outd
 
 | Sites | Add site with place search | Forecast overview |
 | --- | --- | --- |
-| <img src="Screenshot(Gonna Add Here)" width="220" alt="Saved sites"> | <img src="Screenshot  (Gonna Add Here)" width="220" alt="Add site form with place search"> | <img src="Screenshot(Gonna Add Here)" width="220" alt="Forecast overview"> |
+| <img src="docs/screenshots/06_sites_list.png" width="220" alt="Saved sites"> | <img src="docs/screenshots/07_site_form_search.png" width="220" alt="Add site form with place search"> | <img src="docs/screenshots/08_forecast_overview.png" width="220" alt="Forecast overview"> |
 
 | Hourly conditions | Manual weather entry | Offline banner |
 | --- | --- | --- |
-| <img src="Screenshot(Gonna Add Here)" width="220" alt="Hourly conditions table"> | <img src="Screenshot(Gonna Add Here)" width="220" alt="Manual weather entry"> | <img src="Screenshot(Gonna Add Here)" width="220" alt="Offline banner with cached forecast"> |
+| <img src="docs/screenshots/09_hourly_conditions.png" width="220" alt="Hourly conditions table"> | <img src="docs/screenshots/10_manual_weather.png" width="220" alt="Manual weather entry"> | <img src="docs/screenshots/11_offline_banner.png" width="220" alt="Offline banner with cached forecast"> |
 
 ### Planning a shift
 
 | Shift builder | Task planner | Add task |
 | --- | --- | --- |
-| <img src="Screenshot(Gonna Add Here)" width="220" alt="Shift builder"> | <img src="Screenshot(Gonna Add Here)" width="220" alt="Task planner"> | <img src="Screenshot(Gonna Add Here)" width="220" alt="Add task form"> |
+| <img src="docs/screenshots/12_shift_builder.png" width="220" alt="Shift builder"> | <img src="docs/screenshots/13_task_planner.png" width="220" alt="Task planner"> | <img src="docs/screenshots/14_task_form.png" width="220" alt="Add task form"> |
 
 | Break plan timeline | Flagged hours and reminders | Edit a break |
 | --- | --- | --- |
-| <img src="Screenshot(Gonna Add Here)" width="220" alt="Break plan timeline"> | <img src="Screenshot(Gonna Add Here)" width="220" alt="Flagged hours and hydration reminders"> | <img src="Screenshot(Gonna Add Here)" width="220" alt="Edit break dialog"> |
+| <img src="docs/screenshots/15_break_plan_timeline.png" width="220" alt="Break plan timeline"> | <img src="docs/screenshots/16_break_plan_flagged_hours.png" width="220" alt="Flagged hours and hydration reminders"> | <img src="docs/screenshots/17_edit_break.png" width="220" alt="Edit break dialog"> |
 
 ### Settings and plans
 
 | Alert settings | Settings tab | Saved plans |
 | --- | --- | --- |
-| <img src="Screenshot(Gonna Add Here)" width="220" alt="Alert settings"> | <img src="Screenshot(Gonna Add Here)" width="220" alt="Settings tab"> | <img src="Screenshot(Gonna Add Here)" width="220" alt="Saved plans list"> |
+| <img src="docs/screenshots/18_alert_settings.png" width="220" alt="Alert settings"> | <img src="docs/screenshots/19_settings.png" width="220" alt="Settings tab"> | <img src="docs/screenshots/20_saved_plans.png" width="220" alt="Saved plans list"> |
 
 ## What the app does
 
