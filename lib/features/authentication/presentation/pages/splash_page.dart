@@ -17,7 +17,7 @@ class SplashPage extends StatelessWidget {
     return AnnotatedRegion<SystemUiOverlayStyle>(
       value: SystemUiOverlayStyle.light,
       child: Scaffold(
-        backgroundColor: AppColors.primary,
+        backgroundColor: AppColors.background,
         body: SafeArea(
           child: Center(
             child: SingleChildScrollView(
@@ -40,7 +40,7 @@ class SplashPage extends StatelessWidget {
                       AppStrings.appName,
                       textAlign: TextAlign.center,
                       style: textTheme.displayLarge
-                          ?.copyWith(color: AppColors.onPrimary),
+                          ?.copyWith(color: AppColors.textPrimary),
                     ),
                   ),
                   const SizedBox(height: AppSpacing.sm),
@@ -50,19 +50,24 @@ class SplashPage extends StatelessWidget {
                       'A planning aid, not a medical or safety assessment.',
                       textAlign: TextAlign.center,
                       style: textTheme.bodyLarge?.copyWith(
-                        color: AppColors.onPrimary.withValues(alpha: 0.72),
+                        color: AppColors.textPrimary,
                       ),
                     ),
                   ),
                   const SizedBox(height: AppSpacing.xl),
-                  SizedBox(
-                    width: 96,
-                    child: LinearProgressIndicator(
-                      minHeight: 2,
-                      color: AppColors.onPrimary,
-                      backgroundColor: AppColors.onPrimary.withValues(alpha: 0.18),
-                    ),
-                  ),
+                 SizedBox(
+  width: 96,
+  child: TweenAnimationBuilder<double>(
+    tween: Tween(begin: 0, end: 1),
+    duration: const Duration(seconds: 2),
+    builder: (context, value, _) => LinearProgressIndicator(
+      value: value,
+      minHeight: 2,
+      color: AppColors.textPrimary,
+      backgroundColor: AppColors.onPrimary.withValues(alpha: 0.18),
+    ),
+  ),
+),
                 ],
               ),
             ),
